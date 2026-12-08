@@ -15,6 +15,7 @@ public class Runtime {
   static List<Class<?>> caseclasses =
       List.of(
           // Add new cases sorted to the list.
+          jpamb.cases.ArrayBoundsProject.class,
           jpamb.cases.Arrays.class,
           jpamb.cases.BitOperations.class,
           jpamb.cases.Calls.class,
